@@ -1,0 +1,17 @@
+{
+    "all":                 false,
+    "reports-dir":         "tst/.c8",
+    "extension":           [ ".ts", ".js" ],
+    "src":                 [ "." ],
+    "include":             [ "src/ink-editor-engine-*.ts", "src/ink-editor-text.ts" ],
+    "exclude":             [ "node_modules/**/*" ],
+    "exclude-after-remap": true,
+    "check-coverage":      true,
+    "statements":          80,
+    "branches":            70,
+    "functions":           80,
+    "lines":               80,
+    "reporter":            [ "text", "html" ],
+    "clean":               true
+}
+

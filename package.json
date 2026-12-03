@@ -1,0 +1,80 @@
+{
+    "name":                           "@rse/ink-editor",
+    "version":                        "0.9.0",
+    "description":                    "Text Editor with Exchangeable Editing Modes for Ink",
+    "publishConfig":                  { "access": "public" },
+    "keywords":                       [   "ink", "react", "terminal", "tui",
+                                          "text", "editor", "textarea", "widget",
+                                          "vim", "emacs", "nano", "vscode" ],
+    "license":                        "MIT",
+    "repository":                     { "type": "git", "url": "git+https://github.com/rse/ink-editor.git" },
+    "homepage":                       "https://github.com/rse/ink-editor",
+    "bugs":                           "https://github.com/rse/ink-editor/issues",
+    "author": {
+        "name":                       "Dr. Ralf S. Engelschall",
+        "email":                      "rse@engelschall.com",
+        "url":                        "http://engelschall.com"
+    },
+    "type":                           "module",
+    "types":                          "./dst-stage1/ink-editor.d.ts",
+    "module":                         "./dst-stage2/ink-editor.esm.js",
+    "main":                           "./dst-stage2/ink-editor.esm.js",
+    "exports": {
+        ".":                          { "types": "./dst-stage1/ink-editor.d.ts", "default": "./dst-stage2/ink-editor.esm.js" }
+    },
+    "bin": {
+        "ink-editor":                 "./dst-stage2/ink-editor-cli.esm.js"
+    },
+    "devDependencies": {
+        "patch-package":              "8.0.1",
+        "@rse/stx":                   "1.1.7",
+        "shx":                        "0.4.0",
+        "eslint":                     "10.16.0",
+        "globals":                    "17.15.0",
+        "@eslint/js":                 "10.0.1",
+        "knip":                       "6.51.0",
+        "jiti":                       "2.7.0",
+        "tsx":                        "4.23.15",
+        "mocha":                      "12.0.3",
+        "chai":                       "6.3.0",
+        "c8":                         "12.0.0",
+        "source-map-support":         "0.5.21",
+        "typescript":                 "6.0.3",
+        "typescript-eslint":          "8.74.0",
+        "@typescript-eslint/parser":  "8.74.0",
+        "ink":                        "8.0.0",
+        "react":                      "19.3.1",
+        "vite":                       "8.4.1",
+        "@wroud/vite-plugin-tsc":     "1.0.1",
+        "chokidar-cli":               "3.0.0",
+        "open-cli":                   "9.0.0",
+        "cross-env":                  "10.1.0",
+
+        "@types/node":                "26.6.11",
+        "@types/react":               "19.3.3",
+        "@types/mocha":               "10.0.10",
+        "@types/chai":                "5.2.3"
+    },
+    "peerDependencies": {
+        "ink":                        ">=8.0.0",
+        "react":                      ">=19.0.0"
+    },
+    "allowScripts": {
+        "fsevents":                   true,
+        "esbuild":                    true
+    },
+    "dependencies": {
+        "better-ink-ui":              "0.1.4",
+        "shiki":                      "4.6.0"
+    },
+    "engines": {
+        "node":                       ">=22.18.0"
+    },
+    "scripts": {
+        "prepare":                    "npm start patch-apply",
+        "prepublishOnly":             "npm start build",
+        "start":                      "stx -v4 -c etc/stx.conf",
+        "test":                       "npm start test"
+    }
+}
+

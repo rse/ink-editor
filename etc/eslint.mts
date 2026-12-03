@@ -1,0 +1,84 @@
+/*
+**  Ink-Editor -- Text Editor with Exchangeable Editing Modes for Ink
+**  Copyright (c) 2026 Dr. Ralf S. Engelschall <rse@engelschall.com>
+**
+**  Permission is hereby granted, free of charge, to any person obtaining
+**  a copy of this software and associated documentation files (the
+**  "Software"), to deal in the Software without restriction, including
+**  without limitation the rights to use, copy, modify, merge, publish,
+**  distribute, sublicense, and/or sell copies of the Software, and to
+**  permit persons to whom the Software is furnished to do so, subject to
+**  the following conditions:
+**
+**  The above copyright notice and this permission notice shall be included
+**  in all copies or substantial portions of the Software.
+**
+**  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+**  EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+**  MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+**  IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+**  CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+**  TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+**  SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+*/
+
+import globals           from "globals"
+import js                from "@eslint/js"
+import pluginTS          from "typescript-eslint"
+import parserTS          from "@typescript-eslint/parser"
+
+export default [
+    js.configs.recommended,
+    ...pluginTS.configs.strict,
+    ...pluginTS.configs.stylistic,
+    {
+        files: [ "**/*.ts" ],
+        languageOptions: {
+            ecmaVersion: 2022,
+            sourceType:  "module",
+            parser:      parserTS,
+            parserOptions: {
+                ecmaFeatures: { jsx: false }
+            },
+            globals: {
+                ...globals.node
+            },
+        },
+        rules: {
+            "indent":                                      [ "error", 4, { SwitchCase: 1, flatTernaryExpressions: true } ],
+            "linebreak-style":                             [ "error", "unix" ],
+            "semi":                                        [ "error", "never" ],
+            "operator-linebreak":                          [ "error", "after", { overrides: { "&&": "before", "||": "before", "?": "before", ":": "before" } } ],
+            "brace-style":                                 [ "error", "stroustrup", { allowSingleLine: true } ],
+            "quotes":                                      [ "error", "double" ],
+            "no-multi-spaces":                             "off",
+            "no-multiple-empty-lines":                     "off",
+            "key-spacing":                                 "off",
+            "object-property-newline":                     "off",
+            "curly":                                       "off",
+            "space-in-parens":                             "off",
+            "no-console":                                  "off",
+            "lines-between-class-members":                 "off",
+            "array-bracket-spacing":                       "off",
+
+            "@typescript-eslint/no-empty-function":               "off",
+            "@typescript-eslint/no-explicit-any":                 "off",
+            "@typescript-eslint/no-unused-vars":                  [ "error", {
+                argsIgnorePattern:         "^_",
+                varsIgnorePattern:         "^_",
+                caughtErrorsIgnorePattern: "^_"
+            } ],
+            "@typescript-eslint/no-non-null-assertion":           "off",
+            "@typescript-eslint/consistent-type-definitions":     "off",
+            "@typescript-eslint/array-type":                      "off",
+            "@typescript-eslint/consistent-indexed-object-style": "off",
+            "@typescript-eslint/no-dynamic-delete":               "off",
+            "@typescript-eslint/no-inferrable-types":             "off",
+            "@typescript-eslint/consistent-generic-constructors": "off",
+            "@typescript-eslint/no-this-alias":                   "off",
+            "@typescript-eslint/unified-signatures":              "off",
+            "@typescript-eslint/no-empty-object-type":            "off",
+            "@typescript-eslint/no-extraneous-class":             "off"
+        }
+    }
+]
