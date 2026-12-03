@@ -23,7 +23,7 @@
         ".":                          { "types": "./dst-stage1/ink-editor.d.ts", "default": "./dst-stage2/ink-editor.esm.js" }
     },
     "bin": {
-        "ink-editor":                 "./dst-stage2/ink-editor-cli.esm.js"
+        "ink-editor":                 "dst-stage2/ink-editor-cli.esm.js"
     },
     "devDependencies": {
         "patch-package":              "8.0.1",
