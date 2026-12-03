@@ -1,6 +1,6 @@
 {
     "name":                           "@rse/ink-editor",
-    "version":                        "0.9.0",
+    "version":                        "0.9.1",
     "description":                    "Text Editor with Exchangeable Editing Modes for Ink",
     "publishConfig":                  { "access": "public" },
     "keywords":                       [   "ink", "react", "terminal", "tui",
