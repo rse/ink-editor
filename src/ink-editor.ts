@@ -23,19 +23,19 @@
 */
 
 /*  internal dependencies  */
-import type { EditorModeFactory } from "./ink-editor-mode"
-import { VimMode }                from "./ink-editor-mode-vim"
-import { EmacsMode }              from "./ink-editor-mode-emacs"
-import { NanoMode }               from "./ink-editor-mode-nano"
-import { CodeMode }               from "./ink-editor-mode-vscode"
+import type { EditorModeFactory } from "./ink-editor-mode.js"
+import { VimMode }                from "./ink-editor-mode-vim.js"
+import { EmacsMode }              from "./ink-editor-mode-emacs.js"
+import { NanoMode }               from "./ink-editor-mode-nano.js"
+import { CodeMode }               from "./ink-editor-mode-vscode.js"
 
 /*  re-export the public API  */
-export type *                                     from "./ink-editor-mode"
-export type { TextOps }                           from "./ink-editor-text"
-export type { Syntax, SyntaxRange, SyntaxStyle }  from "./ink-editor-syntax"
-export type { EditorProps }                       from "./ink-editor-widget"
-export { Editor }                                 from "./ink-editor-widget"
-export { syntaxLanguage, syntaxLoad }             from "./ink-editor-syntax"
+export type *                                     from "./ink-editor-mode.js"
+export type { TextOps }                           from "./ink-editor-text.js"
+export type { Syntax, SyntaxRange, SyntaxStyle }  from "./ink-editor-syntax.js"
+export type { EditorProps }                       from "./ink-editor-widget.js"
+export { Editor }                                 from "./ink-editor-widget.js"
+export { syntaxLanguage, syntaxLoad }             from "./ink-editor-syntax.js"
 export { VimMode, EmacsMode, NanoMode, CodeMode }
 
 /*  the editing modes, by their name  */

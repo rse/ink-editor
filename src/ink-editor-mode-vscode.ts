@@ -26,10 +26,10 @@
     (dependency-free: it knows nothing about React, Ink, or any terminal)  */
 
 /*  internal dependencies  */
-import { literalRegExp }              from "./ink-editor-text"
-import { Code }                       from "./ink-editor-engine-vscode"
-import type { CodeOutcome }           from "./ink-editor-engine-vscode"
-import type { EditorKey, EditorBinding, EditorMode, EditorResult, EditorStatus } from "./ink-editor-mode"
+import { literalRegExp }              from "./ink-editor-text.js"
+import { Code }                       from "./ink-editor-engine-vscode.js"
+import type { CodeOutcome }           from "./ink-editor-engine-vscode.js"
+import type { EditorKey, EditorBinding, EditorMode, EditorResult, EditorStatus } from "./ink-editor-mode.js"
 
 /*  mapping of a key press onto VS Code key tokens like "x", "ctrl+s", or "shift+alt+down"  */
 const keyOf = (input: string, key: EditorKey): string[] => {

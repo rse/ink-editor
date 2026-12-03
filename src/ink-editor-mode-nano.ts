@@ -26,10 +26,10 @@
     (dependency-free: it knows nothing about React, Ink, or any terminal)  */
 
 /*  internal dependencies  */
-import { literalRegExp }              from "./ink-editor-text"
-import { Nano }                       from "./ink-editor-engine-nano"
-import type { NanoOutcome }           from "./ink-editor-engine-nano"
-import type { EditorKey, EditorBinding, EditorMode, EditorResult, EditorStatus } from "./ink-editor-mode"
+import { literalRegExp }              from "./ink-editor-text.js"
+import { Nano }                       from "./ink-editor-engine-nano.js"
+import type { NanoOutcome }           from "./ink-editor-engine-nano.js"
+import type { EditorKey, EditorBinding, EditorMode, EditorResult, EditorStatus } from "./ink-editor-mode.js"
 
 /*  mapping of a key press onto Nano key tokens like "x", "^X", "M-U", or "Up"  */
 const keyOf = (input: string, key: EditorKey): string[] => {

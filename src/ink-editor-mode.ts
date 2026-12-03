@@ -26,7 +26,7 @@
     (dependency-free: it knows nothing about React, Ink, or any terminal)  */
 
 /*  internal dependencies  */
-import type { TextOps } from "./ink-editor-text"
+import type { TextOps } from "./ink-editor-text.js"
 
 /*  a key press (structurally a subset of the "Key" of Ink)  */
 export interface EditorKey {

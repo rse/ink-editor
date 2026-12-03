@@ -26,10 +26,10 @@
     (dependency-free: it knows nothing about React, Ink, or any terminal)  */
 
 /*  internal dependencies  */
-import { lineAt, lineEnd }        from "./ink-editor-text"
-import { Vim, toRegExp }          from "./ink-editor-engine-vim"
-import type { Mode }              from "./ink-editor-engine-vim"
-import type { EditorKey, EditorBinding, EditorMode, EditorHost, EditorError, EditorResult, EditorStatus } from "./ink-editor-mode"
+import { lineAt, lineEnd }        from "./ink-editor-text.js"
+import { Vim, toRegExp }          from "./ink-editor-engine-vim.js"
+import type { Mode }              from "./ink-editor-engine-vim.js"
+import type { EditorKey, EditorBinding, EditorMode, EditorHost, EditorError, EditorResult, EditorStatus } from "./ink-editor-mode.js"
 
 /*  mapping of a key press onto Vim key tokens like "x" or "<C-r>"  */
 const keyOf = (input: string, key: EditorKey): string[] => {

@@ -30,9 +30,9 @@ import { Box, Text, useInput, usePaste, useStdout, useWindowSize } from "ink"
 import { Textarea, TextareaUtils, osc52 }                          from "better-ink-ui"
 
 /*  internal dependencies  */
-import type { TextOps }                                            from "./ink-editor-text"
-import type { EditorMode, EditorModeFactory, EditorHost, EditorResult } from "./ink-editor-mode"
-import type { Syntax }                                             from "./ink-editor-syntax"
+import type { TextOps }                                            from "./ink-editor-text.js"
+import type { EditorMode, EditorModeFactory, EditorHost, EditorResult } from "./ink-editor-mode.js"
+import type { Syntax }                                             from "./ink-editor-syntax.js"
 
 const h = React.createElement
 

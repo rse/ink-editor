@@ -27,8 +27,8 @@
 
 /*  internal dependencies  */
 import { lineStart, lineEnd, lineNo, lineAt, toOffset, isWord, wordBegin, paragraphEnd, paragraphBegin, isBlank,
-    literalRegExp, findNext, findPrevious, goalColumn, rowMove, fillParagraph } from "./ink-editor-text"
-import type { TextOps }                                                       from "./ink-editor-text"
+    literalRegExp, findNext, findPrevious, goalColumn, rowMove, fillParagraph } from "./ink-editor-text.js"
+import type { TextOps }                                                       from "./ink-editor-text.js"
 
 /*  the outcome of a file operation: a message, whether it is an error,
     and whether forcing it would overwrite an existing other file  */

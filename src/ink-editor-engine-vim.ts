@@ -26,8 +26,8 @@
     (dependency-free: it knows nothing about React, Ink, or any terminal)  */
 
 /*  internal dependencies  */
-import { lineStart, lineEnd, lineNo, lineAt, toCursor, toOffset, isSpace, isIdent } from "./ink-editor-text"
-import type { TextOps }                                                             from "./ink-editor-text"
+import { lineStart, lineEnd, lineNo, lineAt, toCursor, toOffset, isSpace, isIdent } from "./ink-editor-text.js"
+import type { TextOps }                                                             from "./ink-editor-text.js"
 
 /*  the editing modes  */
 export type Mode = "normal" | "insert" | "replace" | "visual" | "vline" | "cmdline"

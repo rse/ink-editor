@@ -26,10 +26,10 @@
     (dependency-free: it knows nothing about React, Ink, or any terminal)  */
 
 /*  internal dependencies  */
-import { literalRegExp }              from "./ink-editor-text"
-import { Emacs }                      from "./ink-editor-engine-emacs"
-import type { EmacsOutcome }          from "./ink-editor-engine-emacs"
-import type { EditorKey, EditorBinding, EditorMode, EditorResult, EditorStatus } from "./ink-editor-mode"
+import { literalRegExp }              from "./ink-editor-text.js"
+import { Emacs }                      from "./ink-editor-engine-emacs.js"
+import type { EmacsOutcome }          from "./ink-editor-engine-emacs.js"
+import type { EditorKey, EditorBinding, EditorMode, EditorResult, EditorStatus } from "./ink-editor-mode.js"
 
 /*  mapping of a key press onto Emacs key tokens like "x", "C-x", "M-f", or "<up>"  */
 const keyOf = (input: string, key: EditorKey): string[] => {

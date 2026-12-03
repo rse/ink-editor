@@ -34,9 +34,9 @@ import { render }                                        from "better-ink-ui"
 
 /*  internal dependencies  */
 import { Editor, editorModes as modes,
-    syntaxLanguage, syntaxLoad }                         from "./ink-editor"
+    syntaxLanguage, syntaxLoad }                         from "./ink-editor.js"
 import type { Syntax, EditorModeFactory,
-    EditorHost, EditorResult }                           from "./ink-editor"
+    EditorHost, EditorResult }                           from "./ink-editor.js"
 
 const h = React.createElement
 
